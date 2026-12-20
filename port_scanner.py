@@ -1,9 +1,11 @@
 import socket
 import threading
 
-target = "127.0.0.1"
+target = input("Enter target IP: ")
+start_port=int(input("Start port: "))
+end_port=int(input("End port: "))
 threads=[]
-port =135
+#port =135
 
 def scan_port(port):
     s=socket.socket(socket.AF_INET,socket.SOCK_STREAM)
@@ -14,7 +16,7 @@ def scan_port(port):
         print("Port",port,"is open")
     s.close()
 
-for port in range(1, 1025):
+for port in range(start_port, end_port+1):
     t = threading.Thread(target=scan_port, args=(port,))
     threads.append(t)
     t.start()
