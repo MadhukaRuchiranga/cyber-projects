@@ -12,8 +12,15 @@ def scan_port(port):
     s.settimeout(0.5)
 
     result=s.connect_ex((target,port))
+
     if result == 0:
-        print("Port",port,"is open")
+        print("Port", port, "is open")
+        try:
+            s.send(b"Hello\r\n")
+            banner=s.recv(1024).decode().strip()
+            print(" Banner:",banner)
+        except:
+            pass
     s.close()
 
 for port in range(start_port, end_port+1):
