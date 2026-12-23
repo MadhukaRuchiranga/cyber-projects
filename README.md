@@ -7,3 +7,9 @@ Everything here is tested only on my own machines or in legal lab environments.
 
 A multithreaded TCP port scanner in Python.
 It takes a target and a port range, finds open ports, and grabs banners from services that respond.
+
+## Project 2: Paket sniffer
+
+A packet sniffer in Python using Scapy.
+It captures traffic on my own machine, filters web traffic on port 80, and prints the readable data inside each packet.
+It shows why unencrypted HTTP is unsafe, and why HTTPS matters.
