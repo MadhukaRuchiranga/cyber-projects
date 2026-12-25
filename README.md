@@ -13,3 +13,7 @@ It takes a target and a port range, finds open ports, and grabs banners from ser
 A packet sniffer in Python using Scapy.
 It captures traffic on my own machine, filters web traffic on port 80, and prints the readable data inside each packet.
 It shows why unencrypted HTTP is unsafe, and why HTTPS matters.
+
+## Project 3: Hashing and Salting Demo
+
+A Python demo using hashlib. It hashes a password with SHA-256, cracks a weak one with a small wordlist, then adds a random salt to show how salting defeats pre-made hash lists. Run only on my own test data.
